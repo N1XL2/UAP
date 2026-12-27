@@ -1,0 +1,14 @@
+{
+    "input_dim": 100,
+    "num_classes": 4,
+    "hidden_layers": [
+        256,
+        128,
+        64
+    ],
+    "dropout": [
+        0.3,
+        0.3,
+        0.2
+    ]
+}

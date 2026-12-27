@@ -1,0 +1,23 @@
+[
+    "year",
+    "region",
+    "country",
+    "crop",
+    "farm_size_hectares",
+    "farm_type",
+    "soil_type",
+    "irrigation_type",
+    "ai_system_used",
+    "technology_stack",
+    "ai_adoption_score",
+    "mechanization_index",
+    "iot_sensor_density_per_ha",
+    "drone_usage_hours_per_month",
+    "satellite_monitoring_score",
+    "avg_temperature_c",
+    "annual_rainfall_mm",
+    "soil_moisture_percent",
+    "fertilizer_kg_per_ha",
+    "pesticide_litre_per_ha",
+    "water_use_m3_per_ha"
+]
