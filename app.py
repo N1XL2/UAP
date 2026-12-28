@@ -87,7 +87,7 @@ MODEL_SCALE = alt.Scale(domain=["MLP", "TabNet"], range=["#7768ee", "#55a6e8"])
 
 def overview():
     html("<section class='welcome-row'><div><div class='eyebrow'><span class='eyebrow-line'></span> AGRICULTURE INTELLIGENCE PLATFORM</div>"
-         "<h1>Risk insights,<br><span>powered by AI.</span></h1><p class='lead-copy'>An intelligent view of agricultural risk patterns using "
+         "<h1>Risk insights,<br><span>built for foresight.</span></h1><p class='lead-copy'>An intelligent view of agricultural risk patterns using "
          "machine learning models trained on modern farming data.</p></div><div class='hero-art'><div class='orbit orbit-one'></div>"
          "<div class='orbit orbit-two'></div><div class='hero-plant'><i class='bi bi-flower1'></i></div><div class='float-chip chip-top'>"
          "<i class='bi bi-activity'></i> Risk analytics</div><div class='float-chip chip-bottom'><i class='bi bi-cpu'></i> MLP + TabNet</div></div></section>")
